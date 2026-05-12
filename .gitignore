@@ -1,0 +1,23 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.synctex(busy)
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+texput.log
+
+# Build output PDF (compiled paper) — keep figure PDFs which live in subdirs
+/acl-style-files-master/acl_latex.pdf
+
+# macOS
+.DS_Store
